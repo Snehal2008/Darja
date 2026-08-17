@@ -1,0 +1,397 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1920&q=80");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    overflow:hidden;
+}
+
+/* HEADER */
+
+header{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo h2{
+    color:#fff;
+    font-size:38px;
+    font-weight:800;
+}
+
+.logo span{
+    color:#ffd54f;
+    letter-spacing:4px;
+    font-size:14px;
+    font-weight:600;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#fff;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+/* LOGIN SECTION */
+
+.login-page{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* GLASS CARD */
+
+.glass-box{
+    width:400px;
+    padding:30px;
+    border-radius:12px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.30);
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+    text-align:center;
+}
+
+/* LOGIN ICON */
+
+.login-icon{
+    width:70px;
+    height:70px;
+    margin:auto;
+    margin-bottom:15px;
+    border-radius:10px;
+    background:rgba(255,255,255,.20);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-icon i{
+    color:#fff;
+    font-size:32px;
+}
+
+.glass-box h1{
+    color:#fff;
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.glass-box p{
+    color:#eee;
+    margin-bottom:20px;
+    font-size:15px;
+}
+/* ===========================
+   INPUT FIELDS
+=========================== */
+
+.input-box{
+    width:100%;
+    height:50px;
+    margin:15px 0;
+    position:relative;
+}
+
+.input-box input{
+    width:100%;
+    height:100%;
+    border:none;
+    outline:none;
+    background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.30);
+    border-radius:8px;
+    backdrop-filter:blur(8px);
+    padding:0 45px 0 15px;
+    color:#fff;
+    font-size:15px;
+    transition:.3s;
+}
+
+.input-box input::placeholder{
+    color:#eee;
+}
+
+.input-box input:focus{
+    border:1px solid #ffd54f;
+    background:rgba(255,255,255,.25);
+    box-shadow:0 0 15px rgba(255,213,79,.30);
+}
+
+.input-box i{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#ffd54f;
+    font-size:16px;
+}
+
+/* ===========================
+   REMEMBER ME
+=========================== */
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:15px 0 20px;
+    color:#fff;
+    font-size:14px;
+}
+
+.options input{
+    accent-color:#ff9800;
+    margin-right:5px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#ffd54f;
+    font-weight:600;
+}
+
+.options a:hover{
+    text-decoration:underline;
+}
+
+/* ===========================
+   LOGIN BUTTON
+=========================== */
+
+button{
+    width:100%;
+    height:50px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(135deg,#ff9800,#ffc107);
+    color:#fff;
+    font-size:17px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(255,152,0,.40);
+}
+
+/* ===========================
+   REGISTER LINK
+=========================== */
+
+.register{
+    margin-top:18px;
+    color:#fff;
+    font-size:14px;
+}
+
+.register a{
+    color:#ffd54f;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.register a:hover{
+    text-decoration:underline;
+}
+/* ===========================
+   GLASS CARD ANIMATION
+=========================== */
+
+.glass-box{
+    animation:fadeIn .8s ease;
+    transition:.4s;
+}
+
+.glass-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   LOGIN ICON EFFECT
+=========================== */
+
+.login-icon{
+    transition:.4s;
+}
+
+.login-icon:hover{
+    transform:rotate(10deg) scale(1.08);
+    background:rgba(255,255,255,.30);
+}
+
+/* ===========================
+   BUTTON RIPPLE EFFECT
+=========================== */
+
+button{
+    position:relative;
+    overflow:hidden;
+}
+
+button::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:0;
+    height:0;
+    border-radius:50%;
+    background:rgba(255,255,255,.25);
+    transform:translate(-50%,-50%);
+    transition:.5s;
+}
+
+button:hover::before{
+    width:350px;
+    height:350px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    nav{
+        gap:18px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .glass-box{
+        width:90%;
+        max-width:400px;
+        padding:25px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    body{
+        overflow:auto;
+        padding:20px;
+    }
+
+    header{
+        position:static;
+        margin-bottom:20px;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .glass-box{
+        width:100%;
+        padding:22px;
+        border-radius:10px;
+    }
+
+    .glass-box h1{
+        font-size:28px;
+    }
+
+    .login-icon{
+        width:60px;
+        height:60px;
+    }
+
+    .login-icon i{
+        font-size:28px;
+    }
+
+    .input-box{
+        height:46px;
+    }
+
+    button{
+        height:46px;
+        font-size:16px;
+    }
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff9800;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#f2f2f2;
+}
+
+/* ===========================
+   TEXT SELECTION
+=========================== */
+
+::selection{
+    background:#ff9800;
+    color:#fff;
+}
